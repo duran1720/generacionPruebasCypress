@@ -1,0 +1,148 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 3,
+    "passes": 2,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-03-09T16:27:57.799Z",
+    "end": "2026-03-09T16:28:06.840Z",
+    "duration": 9041,
+    "testsRegistered": 3,
+    "passPercent": 66.66666666666666,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "29da4ccf-c0de-4cb2-ad99-fe9b14eab212",
+      "title": "",
+      "fullFile": "cypress\\e2e\\pruebas_reporte.cy.js",
+      "file": "cypress\\e2e\\pruebas_reporte.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "d27b86fb-afc3-4d0c-93cc-82f79098222a",
+          "title": "Actividad de Generación de Reportes",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Ejemplo 1: Login Correcto (Simulado)",
+              "fullTitle": "Actividad de Generación de Reportes Ejemplo 1: Login Correcto (Simulado)",
+              "timedOut": null,
+              "duration": 2765,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://example.cypress.io/commands/actions');\ncy.get('.action-email').type('test@sena.edu.co');\ncy.get('.action-email').should('have.value', 'test@sena.edu.co');",
+              "err": {},
+              "uuid": "ce656867-9a3a-42f9-bc38-bf1f69b8607f",
+              "parentUUID": "d27b86fb-afc3-4d0c-93cc-82f79098222a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ejemplo 2: Validar texto incorrecto",
+              "fullTitle": "Actividad de Generación de Reportes Ejemplo 2: Validar texto incorrecto",
+              "timedOut": null,
+              "duration": 4345,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://example.cypress.io');\n// Esta prueba fallará a propósito para generar la captura\ncy.contains('Texto que no existe');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Texto que no existe' but never did.",
+                "estack": "AssertionError: Timed out retrying after 4000ms: Expected to find content: 'Texto que no existe' but never did.\n    at Context.eval (webpack://generacionreportescypress/./cypress/e2e/pruebas_reporte.cy.js:14:7)",
+                "diff": null
+              },
+              "uuid": "549939b9-02ec-4cf9-87ce-c6f8f12cb21b",
+              "parentUUID": "d27b86fb-afc3-4d0c-93cc-82f79098222a",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Ejemplo 3: Navegación de utilidades",
+              "fullTitle": "Actividad de Generación de Reportes Ejemplo 3: Navegación de utilidades",
+              "timedOut": null,
+              "duration": 172,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://example.cypress.io/utilities');\ncy.contains('Utilities').should('be.visible');",
+              "err": {},
+              "uuid": "9229efb2-29f4-4f16-bd0e-705707b3d70b",
+              "parentUUID": "d27b86fb-afc3-4d0c-93cc-82f79098222a",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "ce656867-9a3a-42f9-bc38-bf1f69b8607f",
+            "9229efb2-29f4-4f16-bd0e-705707b3d70b"
+          ],
+          "failures": [
+            "549939b9-02ec-4cf9-87ce-c6f8f12cb21b"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 7282,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
